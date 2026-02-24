@@ -6,4 +6,5 @@ metadata:
 data:
   MONGO_URL: "mongodb://mongo:27017/vegetableDB"
   PORT: "3000"
-
+  SESSION_SECRET: "vegetable-secret"
+  MONGO_INITDB_DATABASE: "vegetableDB"
